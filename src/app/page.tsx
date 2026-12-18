@@ -192,8 +192,8 @@ function WhyEstimarket() {
               center
               stats={[
                 {
-                  value: "Just $25/mo",
-                  label: "One low fee to access the entire marketplace and bid.",
+                  value: "$0",
+                  label: "Free access to browse the marketplace and send quotes.",
                 },
               ]}
             />
