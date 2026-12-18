@@ -30,17 +30,10 @@ function Hero() {
       <div className="relative mx-auto flex h-full max-w-[1440px] flex-wrap items-center gap-x-10 gap-y-12 px-5 py-16 sm:px-6 lg:px-20 lg:py-0">
         <div className="min-w-0 max-w-[640px] flex-[1_1_420px]">
           <h1 className="text-[40px] font-bold leading-[1.05] text-white sm:text-[56px] lg:text-[64px]">
-            The first{" "}
-            <span className="underline decoration-2 underline-offset-4">real</span>{" "}
-            <span className="font-serif font-normal italic text-accent">
-              marketplace
-            </span>{" "}
-            for home project quotes.
+            We’ll handle the quote shopping for&nbsp;you.
           </h1>
           <p className="mt-6 max-w-[530px] text-lg leading-normal text-[#f3f4f6]">
-            We help homeowners build a professional quality scope for their
-            project, and then list it on an open marketplace for contractors to
-            bid on.
+            The first 100% free, online platform for home project quotes.
           </p>
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
             <ButtonLink href="/waitlist/homeowner" className="w-full sm:w-[197px]">
