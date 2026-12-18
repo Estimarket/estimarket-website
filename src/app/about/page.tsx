@@ -84,9 +84,8 @@ export default function AboutPage() {
                 Lower costs of doing business.
               </h3>
               <p className="mt-3 max-w-[600px] text-[17px] leading-[1.65] text-[#e0e5f2]">
-                Predictable subscription pricing instead of percentage
-                commissions. Pros on Estimarket keep more of every dollar the
-                homeowner pays — the highest in the industry.
+                No subscriptions, no lead fees and no percentage commissions.
+                Pros on Estimarket keep every dollar the homeowner pays.
               </p>
             </div>
           </div>

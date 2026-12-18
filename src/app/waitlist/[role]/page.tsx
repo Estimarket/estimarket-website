@@ -65,7 +65,7 @@ export default async function Page({
         </h1>
         <p className="mx-auto mt-4 max-w-[620px] text-[17px] leading-normal text-white/90">
           {founding
-            ? "Leave your email and zip and we’ll send you the founding-contractor sign-up link the moment it goes live — zero fees for a year and first access to Denver bathroom jobs."
+            ? "Leave your email and zip and we’ll send you the founding-contractor sign-up link the moment it goes live, with first access to Denver bathroom jobs."
             : "Drop your email to get the latest updates and find out when the marketplace and project builder are live in your area."}
         </p>
 

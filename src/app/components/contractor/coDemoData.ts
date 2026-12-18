@@ -14,7 +14,7 @@
 //   - Bids are labor + installation only; the homeowner supplies materials.
 //   - A homeowner's budget is one figure; a contractor's bid is a range, and
 //     the range is always shown bracketing the budget, never as one number.
-//   - Contractors pay a flat monthly fee, never per lead and never per bid.
+//   - Contractors browse and bid for free: no subscription, no lead or bid fees.
 //   - Site visits happen *after* a bid is selected. That is the whole pitch.
 
 import {
@@ -109,5 +109,5 @@ export const SITE_VISIT = {
 /** The hero's celebratory pill. A won bid, not a lead fee. */
 export const WON_AMOUNT = 37850;
 
-/** Hero inbox footer — the flat-fee line, which must never imply per-bid cost. */
-export const ACCESS_LINE = "Bids don’t cost you anything — flat $25/mo access";
+/** Hero inbox footer — the free-access line, which must never imply any cost to bid. */
+export const ACCESS_LINE = "Bids don’t cost you anything — free marketplace access";

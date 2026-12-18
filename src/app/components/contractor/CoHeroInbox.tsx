@@ -103,7 +103,7 @@ export default function CoHeroInbox() {
               ))}
             </div>
 
-            {/* Flat monthly access — never per lead, never per bid. */}
+            {/* Free access — no subscription, never per lead, never per bid. */}
             <div className="mt-[13px] flex items-center justify-between gap-[10px] border-t border-line pt-3">
               <span className="text-[10.5px] text-muted">{ACCESS_LINE}</span>
               <span className="text-[10.5px] font-semibold text-marine">

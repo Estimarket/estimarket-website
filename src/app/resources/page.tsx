@@ -78,7 +78,7 @@ const FAQ_GROUPS = [
     items: [
       {
         q: "What does Estimarket cost?",
-        a: "Homeowners: always free. Contractors: your first 3 months are always free. After that, we offer two tiers: Pro ($25/month, 20 bids) or Elite ($50/month, unlimited bids). No per-bid fees, no per-lead charges, no 12-month contracts.",
+        a: "Nothing. Estimarket is free for homeowners and free for contractors to browse the marketplace and send quotes. No subscriptions, no per-bid fees, no per-lead charges and no contracts.",
       },
       {
         q: "How are payments handled once I hire a contractor?",
