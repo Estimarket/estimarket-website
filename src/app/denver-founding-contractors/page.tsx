@@ -40,14 +40,6 @@ function ClaimButton({ size = "h-14 px-8 text-lg" }: { size?: string }) {
 }
 
 const BENEFIT_ICON_PATHS: Record<string, ReactNode> = {
-  "badge-percent": (
-    <>
-      <path d="M5.13333 11.4933C4.93871 10.6167 4.9686 9.70509 5.2202 8.84309C5.47181 7.98108 5.93699 7.19656 6.57262 6.56226C7.20825 5.92796 7.99374 5.46443 8.85627 5.21463C9.7188 4.96483 10.6304 4.93685 11.5067 5.1333C11.9889 4.37904 12.6533 3.75831 13.4386 3.32835C14.2239 2.89838 15.1047 2.67301 16 2.67301C16.8953 2.67301 17.7761 2.89838 18.5614 3.32835C19.3467 3.75831 20.011 4.37904 20.4933 5.1333C21.3709 4.936 22.2841 4.96385 23.148 5.21425C24.0119 5.46466 24.7984 5.92949 25.4345 6.56551C26.0705 7.20152 26.5353 7.98806 26.7857 8.85197C27.0361 9.71587 27.064 10.6291 26.8667 11.5066C27.6209 11.9889 28.2416 12.6533 28.6716 13.4386C29.1016 14.2238 29.3269 15.1047 29.3269 16C29.3269 16.8952 29.1016 17.7761 28.6716 18.5614C28.2416 19.3466 27.6209 20.011 26.8667 20.4933C27.0631 21.3695 27.0351 22.2812 26.7853 23.1437C26.5355 24.0062 26.072 24.7917 25.4377 25.4273C24.8034 26.063 24.0189 26.5282 23.1569 26.7798C22.2949 27.0314 21.3833 27.0612 20.5067 26.8666C20.025 27.6238 19.3601 28.2472 18.5735 28.6791C17.7869 29.1109 16.904 29.3374 16.0067 29.3374C15.1093 29.3374 14.2264 29.1109 13.4398 28.6791C12.6532 28.2472 11.9883 27.6238 11.5067 26.8666C10.6304 27.0631 9.7188 27.0351 8.85627 26.7853C7.99374 26.5355 7.20825 26.072 6.57262 25.4377C5.93699 24.8034 5.47181 24.0189 5.2202 23.1568C4.9686 22.2948 4.93871 21.3833 5.13333 20.5066C4.37327 20.0256 3.74721 19.3602 3.31339 18.5723C2.87957 17.7843 2.65208 16.8994 2.65208 16C2.65208 15.1005 2.87957 14.2156 3.31339 13.4277C3.74721 12.6397 4.37327 11.9743 5.13333 11.4933Z" />
-      <path d="M20 12L12 20" />
-      <path d="M12 12H12.0133" />
-      <path d="M20 20H20.0133" />
-    </>
-  ),
   eye: (
     <>
       <path d="M2.74932 15.536C2.63819 15.8353 2.63819 16.1646 2.74932 16.464C3.83158 19.0882 5.66867 21.3319 8.02768 22.9108C10.3867 24.4897 13.1614 25.3325 16 25.3325C18.8386 25.3325 21.6133 24.4897 23.9723 22.9108C26.3313 21.3319 28.1684 19.0882 29.2506 16.464C29.3618 16.1646 29.3618 15.8353 29.2506 15.536C28.1684 12.9118 26.3313 10.668 23.9723 9.08919C21.6133 7.51034 18.8386 6.66748 16 6.66748C13.1614 6.66748 10.3867 7.51034 8.02768 9.08919C5.66867 10.668 3.83158 12.9118 2.74932 15.536Z" />
@@ -86,16 +78,10 @@ function BenefitIcon({ icon, className }: { icon: string; className: string }) {
 
 const BENEFITS = [
   {
-    icon: "badge-percent",
-    title: "Zero platform fees for twelve months",
-    body: "Don't pay anything to participate in the marketplace for a full year. After that, just $25/month.",
-    dark: true,
-  },
-  {
     icon: "eye",
     title: "First look at every bathroom lead",
     body: "Only our 10 founding partners will have access to any bathroom projects posted to the marketplace for 3 months.",
-    dark: false,
+    dark: true,
   },
   {
     icon: "credit-card",
@@ -278,13 +264,13 @@ export default async function DenverFoundingContractorsPage() {
             <div className="flex-1">
               <p className="max-w-[520px] text-[17px] leading-[1.65] text-slate">
                 Estimarket is new, and the founding class is how it starts. Ten
-                Denver bathroom pros get every advantage the platform has for a
-                full year — and it costs nothing to find out whether it works
-                for your shop.
+                Denver bathroom pros get first access to every bathroom job —
+                and it costs nothing to find out whether it works for your
+                shop.
               </p>
             </div>
           </div>
-          <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {BENEFITS.map((b) => (
               <div
                 key={b.title}
@@ -372,7 +358,7 @@ export default async function DenverFoundingContractorsPage() {
             Join the team building Denver today.
           </h2>
           <p className="text-lg leading-[1.6] text-white/[0.78]">
-            {"Sign-up takes about five minutes, and you'll lock in zero fees for a year + exclusive access to the market for 3 months."}
+            {"Sign-up takes about five minutes, and you'll lock in exclusive access to the market for 3 months."}
           </p>
           <ClaimButton />
           <p className="text-[13px] text-white/50">

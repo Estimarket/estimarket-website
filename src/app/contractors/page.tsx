@@ -6,7 +6,6 @@ import CoHeroInbox from "../components/contractor/CoHeroInbox";
 import MarketplaceScene from "../components/contractor/MarketplaceScene";
 import BidBuilderScene from "../components/contractor/BidBuilderScene";
 import MatchCloseStill from "../components/contractor/MatchCloseStill";
-import PricingCards from "../components/PricingCards";
 
 export const metadata = {
   title: "For contractors — Estimarket",
@@ -128,7 +127,7 @@ function Problem() {
 }
 
 const SOLUTION_POINTS = [
-  "Cut out pay per lead services. Pay one low monthly fee for marketplace access.",
+  "Cut out pay per lead services. Browse the marketplace and send quotes for free.",
   "Review estimator-quality project overviews and submit bids from anywhere, instead of driving across town for a site visit.",
   "See customer budgets up front and get the hardest part — pricing — out of the way.",
   "Only make in-home visits once you and a customer have already agreed on cost and rough details.",
@@ -346,6 +345,13 @@ function HowItWorks() {
   );
 }
 
+const FREE_ACCESS_POINTS = [
+  "Browse open projects in your service area",
+  "Send quotes from your office — no site visit to bid",
+  "See customer budgets before you bid",
+  "No subscription, no lead fees, no contracts",
+];
+
 function Pricing() {
   return (
     <section className="bg-surface px-5 py-20 sm:px-6 lg:px-20">
@@ -354,21 +360,33 @@ function Pricing() {
           Pricing
         </p>
         <h2 className="mx-auto mt-3 max-w-[820px] text-center text-3xl font-bold leading-tight text-navy sm:text-[44px]">
-          One flat monthly fee.{" "}
+          Free to browse and bid.{" "}
           <span className="text-accent">
             Never pay per project. Never pay for leads.
           </span>
         </h2>
 
-        <PricingCards />
-
-        <div className="mx-auto mt-14 max-w-[1280px] border-t border-line pt-8">
-          <p className="text-center text-sm text-slate">
-            <span className="font-semibold text-navy">
-              Refer a paying contractor
-            </span>{" "}
-            — earn one free month on your current plan.
+        <div className="mx-auto mt-10 flex max-w-[520px] flex-col items-center rounded-[20px] border border-line bg-white p-8 text-center text-navy">
+          <span className="text-5xl font-bold">$0</span>
+          <p className="mt-3 text-sm text-marine">
+            Free access to browse the marketplace and send quotes.
           </p>
+          <div className="my-6 h-px w-full bg-line" />
+          <ul className="flex flex-col gap-3 text-left">
+            {FREE_ACCESS_POINTS.map((point) => (
+              <li key={point} className="flex gap-3 text-sm">
+                <span className="text-marine">✓</span>
+                <span className="text-slate">{point}</span>
+              </li>
+            ))}
+          </ul>
+          <ButtonLink
+            href="/waitlist/contractor"
+            variant="marine"
+            className="mt-8 w-full"
+          >
+            Create your free account →
+          </ButtonLink>
         </div>
       </div>
     </section>
