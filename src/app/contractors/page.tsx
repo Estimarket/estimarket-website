@@ -42,16 +42,13 @@ function Hero() {
       <div className="relative mx-auto flex max-w-[1440px] flex-wrap items-center gap-x-10 gap-y-12 px-5 pb-[72px] pt-16 sm:px-6 lg:px-20">
         <div className="min-w-0 max-w-[620px] flex-[1_1_420px]">
           <h1 className="text-[40px] font-bold leading-[1.08] text-white sm:text-[56px] lg:text-[64px]">
-            A more{" "}
-            <span className="font-serif font-normal italic text-brand">
-              affordable
-            </span>{" "}
-            way to grow your contracting business.
+            A zero cost way to win jobs without an{" "}
+            <span className="whitespace-nowrap">in-home</span> estimate
           </h1>
           <p className="mt-6 max-w-[605px] text-lg leading-relaxed text-[#bfd1e8]">
-            Submit ballpark bids on professional quality project scopes from
-            homeowners in your area. Only make site visits to finalize details
-            and start the work.
+            Submit fully remote ballpark quotes on professional quality project
+            scopes from homeowners in your area. Only make site visits to
+            finalize details and start the work.
           </p>
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
             <ButtonLink
